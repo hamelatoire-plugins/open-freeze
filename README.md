@@ -1,12 +1,8 @@
 # Open Freeze
 
-A bass freeze plugin (VST3 and CLAP, plus an Audio Unit on macOS) in Rust, built with nice-plug. Switching it on holds about a quarter-second of the note and loops it as a whole number of the note's periods, so a held bass note doesn't ripple. An octave layer reads the same loop an octave down or up.
+Open Freeze's source is now in [open-plugins](https://github.com/hamelatoire-plugins/open-plugins/tree/main/plugins/open-freeze), with the rest of the family. This repository is archived, with the code as it was before the move, and it never had a release.
 
-Ported from the Open Bass Pedalboard's freeze pedal (ADR 0045 in that repository). This is a skeleton: the engine and parameters are in place, the editor is not yet built.
+- **Website:** [hamelatoire-plugins.github.io/open-freeze](https://hamelatoire-plugins.github.io/open-freeze/)
+- **Report a problem:** [open-plugins issues](https://github.com/hamelatoire-plugins/open-plugins/issues)
 
-## Build
-
-```sh
-cargo test --lib
-cargo xtask bundle freeze --release
-```
+Licensed under the [GPL-3.0-or-later](COPYING).
